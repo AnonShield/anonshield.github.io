@@ -1,0 +1,67 @@
+WEBVTT
+
+00:00:00.600 --> 00:00:03.480
+AnonShield: Scalable On-Premise Pseudonymization
+
+00:00:03.480 --> 00:00:06.169
+for CSIRT Network Vulnerability Data
+
+00:00:07.184 --> 00:00:11.846
+The report of a CSIRT, an incident response team, lists IP addresses,
+
+00:00:11.914 --> 00:00:15.216
+hostnames and certificates, which draw a map of the network.
+
+00:00:15.990 --> 00:00:20.003
+Sharing that report, or handing it to an AI, exposes the map.
+
+00:00:20.107 --> 00:00:23.102
+Sending it to an outside cloud breaks data sovereignty.
+
+00:00:23.860 --> 00:00:26.585
+AnonShield pseudonymizes everything on site.
+
+00:00:26.690 --> 00:00:29.513
+A model recognizes the identifiers in the text,
+
+00:00:29.558 --> 00:00:31.903
+and each one becomes a code with a secret key.
+
+00:00:32.009 --> 00:00:34.636
+The same address always gets the same code.
+
+00:00:35.402 --> 00:00:42.000
+Processing 70,951 records would take over 92 hours in AnonLFI 2.0,
+
+00:00:42.020 --> 00:00:43.912
+the tool the paper compares against.
+
+00:00:44.016 --> 00:00:49.646
+AnonShield takes 453 seconds, up to 738 times faster.
+
+00:00:50.400 --> 00:00:54.861
+When the file format is known, a configuration points to the sensitive fields,
+
+00:00:54.861 --> 00:00:56.851
+and the model does not need to read them.
+
+00:00:56.955 --> 00:01:02.916
+The CSV drops from 588.5 seconds to 12.55 seconds.
+
+00:01:03.022 --> 00:01:06.225
+Even without a graphics card, on the processor alone,
+
+00:01:06.232 --> 00:01:11.384
+it is at least 535 times faster than AnonLFI 2.0.
+
+00:01:12.142 --> 00:01:15.468
+On 67 records annotated by three specialists,
+
+00:01:15.500 --> 00:01:23.972
+AnonShield pseudonymizes 96.4% of the sensitive entities, against 40.7% for AnonLFI 2.0.
+
+00:01:24.740 --> 00:01:29.169
+In practice, a team runs everything on its own computer and only then shares.
+
+00:01:29.273 --> 00:01:33.813
+The code and a Docker image are open, with a minimal test in under five minutes.

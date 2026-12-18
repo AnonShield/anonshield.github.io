@@ -1,0 +1,70 @@
+WEBVTT
+
+00:00:00.598 --> 00:00:03.387
+AnonShield: pseudonimização local e escalável
+
+00:00:03.387 --> 00:00:05.836
+de dados de vulnerabilidades, para CSIRTs.
+
+00:00:07.950 --> 00:00:12.493
+O relatório de um CSIRT, equipe de resposta a incidentes, traz IPs,
+
+00:00:12.493 --> 00:00:16.085
+nomes de host e certificados, que desenham o mapa da rede.
+
+00:00:17.332 --> 00:00:21.825
+Compartilhar esse relatório, ou entregá-lo a uma IA, expõe o mapa.
+
+00:00:22.402 --> 00:00:25.934
+Mandar para uma nuvem de fora fere a soberania dos dados.
+
+00:00:27.170 --> 00:00:30.185
+O AnonShield pseudonimiza tudo no próprio local.
+
+00:00:30.762 --> 00:00:33.526
+Um modelo reconhece os identificadores no texto,
+
+00:00:33.526 --> 00:00:36.084
+e cada um vira um código com chave secreta.
+
+00:00:36.663 --> 00:00:39.293
+O mesmo endereço sempre vira o mesmo código.
+
+00:00:40.536 --> 00:00:46.026
+Processar 70.951 registros levaria mais de 92 horas no AnonLFI 2.0,
+
+00:00:46.906 --> 00:00:49.176
+a ferramenta com que o artigo se compara.
+
+00:00:49.753 --> 00:00:55.676
+O AnonShield leva 453 segundos, até 738 vezes mais rápido.
+
+00:00:56.926 --> 00:01:01.828
+Quando o formato do arquivo é conhecido, uma configuração aponta os campos sensíveis,
+
+00:01:01.914 --> 00:01:04.364
+e o modelo não precisa ler esses campos.
+
+00:01:04.941 --> 00:01:10.647
+O CSV cai de 588,5 para 12,55 segundos.
+
+00:01:11.227 --> 00:01:14.205
+Mesmo sem placa de vídeo, só com o processador,
+
+00:01:14.244 --> 00:01:17.919
+fica pelo menos 535 vezes mais rápido que o AnonLFI 2.0.
+
+00:01:20.108 --> 00:01:23.796
+Em 67 registros anotados por três especialistas,
+
+00:01:23.882 --> 00:01:31.439
+o AnonShield pseudonimiza 96,4% das entidades sensíveis, contra 40,7% do AnonLFI 2.0.
+
+00:01:33.666 --> 00:01:38.303
+Na prática, a equipe roda tudo no próprio computador e só depois compartilha.
+
+00:01:38.880 --> 00:01:41.477
+O código e uma imagem Docker estão abertos,
+
+00:01:41.477 --> 00:01:44.034
+com teste mínimo em menos de cinco minutos.
