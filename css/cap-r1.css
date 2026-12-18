@@ -1,0 +1,25 @@
+/* Result 1: one clock at two zooms. */
+.cc-r1 .cc-vista { padding: clamp(14px, 2vw, 30px) clamp(14px, 2.4vw, 36px) clamp(12px, 1.8vw, 26px); }
+.r1-quadro { position: relative; width: 100%; }
+.r1-svg { display: block; width: 100%; height: auto; overflow: visible; }
+.r1-svg text { font-family: var(--sans); fill: var(--tinta); }
+
+.r1-tit { font-family: var(--mono) !important; text-transform: uppercase; letter-spacing: 0.07em; font-size: 12px; fill: var(--tinta-3) !important; }
+.r1-nome { font-size: 15.5px; font-weight: 600; fill: var(--tinta-2) !important; }
+.r1-nome-st { fill: var(--indigo-palido) !important; }
+.r1-tempo { font-family: var(--mono) !important; font-size: 19px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.r1-tempo-st { fill: var(--indigo-claro) !important; }
+.r1-kbs { font-family: var(--mono) !important; font-size: 12.5px; fill: var(--tinta-3) !important; }
+.r1-marca { font-family: var(--mono) !important; font-size: 12px; fill: var(--tinta-3) !important; }
+.r1-marcador { font-size: 14px; font-weight: 600; fill: var(--indigo-palido) !important; }
+.r1-badge-n { font-weight: 720; letter-spacing: -0.03em; fill: var(--indigo-claro) !important; }
+.r1-badge-c { font-size: 14.5px; fill: var(--tinta-2) !important; }
+.r1-lane { cursor: default; }
+
+.cc-b-estreito .r1-tit { font-size: 14px; }
+.cc-b-estreito .r1-nome { font-size: 19px; }
+.cc-b-estreito .r1-tempo { font-size: 20px; }
+.cc-b-estreito .r1-kbs { font-size: 15.5px; }
+.cc-b-estreito .r1-marca { font-size: 15px; }
+.cc-b-estreito .r1-marcador { font-size: 16.5px; }
+.cc-b-estreito .r1-badge-c { font-size: 16px; }

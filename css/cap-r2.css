@@ -1,0 +1,40 @@
+/* Result 2: one dot field per version, with the recall and F1 under it. */
+.cc-r2 .cc-vista { padding: clamp(14px, 2vw, 30px) clamp(14px, 2.4vw, 36px) clamp(14px, 2vw, 28px); }
+
+.r2-leg { list-style: none; margin: 0 0 clamp(12px, 1.6vw, 20px); padding: 0; display: flex; flex-wrap: wrap; gap: 6px 22px; font-size: clamp(0.78rem, 0.2vw + 0.72rem, 0.94rem); color: var(--tinta-2); }
+.r2-leg li { display: inline-flex; align-items: center; gap: 0.55em; }
+.r2-pt { display: inline-block; width: 0.8em; height: 0.8em; border-radius: 50%; }
+.r2-pt-tp { background: #818cf8; }
+.r2-pt-fn { background: #f87171; }
+.r2-pt-fp { background: #fbbf24; }
+
+.r2-grade { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: clamp(8px, 1.1vw, 16px); align-items: start; container-type: inline-size; }
+.r2-bloco {
+  display: flex; flex-direction: column; align-items: stretch; gap: 0.7em; min-width: 0; margin: 0; padding: 10px 10px 12px;
+  background: rgba(var(--claro-rgb), 0.035); border: 1px solid var(--linha); border-radius: 12px; color: var(--tinta); font: inherit; text-align: left; cursor: default;
+  transition: background 0.2s, border-color 0.2s;
+}
+.r2-bloco:hover, .r2-bloco:focus-visible { background: rgba(var(--claro-rgb), 0.09); border-color: var(--linha-forte); }
+.r2-b-presidio, .r2-b-filtered, .r2-b-standalone { border-color: rgba(var(--claro-rgb), 0.3); }
+.r2-nome { font-size: clamp(0.78rem, 0.2vw + 0.72rem, 0.95rem); font-weight: 600; line-height: 1.2; min-height: 2.4em; color: var(--tinta-2); }
+.r2-b-presidio .r2-nome, .r2-b-filtered .r2-nome, .r2-b-standalone .r2-nome { color: var(--indigo-palido); }
+.r2-campo { display: block; }
+.r2-cv { display: block; }
+.r2-met { display: flex; flex-direction: column; gap: 0.1em; line-height: 1.1; }
+.r2-rec { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 0.08em; }
+.r2-rec b { font-weight: 720; font-size: clamp(1.5rem, 4.6cqw, 2.9rem); letter-spacing: -0.035em; }
+.r2-rec i { font-style: normal; font-weight: 650; font-size: clamp(0.85rem, 2.3cqw, 1.5rem); margin-right: 0.3em; }
+.r2-rec small { flex-basis: 100%; font-size: clamp(0.72rem, 0.15vw + 0.68rem, 0.85rem); color: var(--tinta-3); font-weight: 500; }
+.r2-rec b, .r2-rec i { color: var(--verde-claro); }
+.r2-b-v1 .r2-rec b, .r2-b-v1 .r2-rec i, .r2-b-v2 .r2-rec b, .r2-b-v2 .r2-rec i { color: var(--vermelho-claro); }
+.r2-f1 { font-size: clamp(0.8rem, 0.2vw + 0.74rem, 0.98rem); color: var(--tinta-2); font-variant-numeric: tabular-nums; }
+.r2-f1 b { font-weight: 650; color: var(--tinta); }
+.r2-cont { display: flex; flex-wrap: wrap; gap: 0 0.7em; font-family: var(--mono); font-size: clamp(0.66rem, 0.15vw + 0.62rem, 0.78rem); color: var(--tinta-3); }
+.r2-c-tp { color: var(--indigo-claro); }
+.r2-c-fn { color: var(--vermelho-claro); }
+.r2-c-fp { color: var(--ambar-claro); }
+
+.cc-b-estreito .r2-grade { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.cc-b-estreito .r2-bloco:last-child { grid-column: 1 / -1; }
+.cc-b-estreito .r2-rec b { font-size: 2.2rem; }
+.cc-b-estreito .r2-rec i { font-size: 1.1rem; }

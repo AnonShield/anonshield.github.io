@@ -1,0 +1,34 @@
+/* Result 3: a log axis, bars that drop, chips for the stages that run, and the speedup spans. */
+.cc-r3 .cc-vista { padding: clamp(14px, 2vw, 30px) clamp(14px, 2.4vw, 36px) clamp(12px, 1.8vw, 26px); }
+.r3-quadro { position: relative; width: 100%; }
+.r3-svg { display: block; width: 100%; height: auto; overflow: visible; }
+.r3-svg text { font-family: var(--sans); fill: var(--tinta); }
+
+.r3-tit { font-family: var(--mono) !important; text-transform: uppercase; letter-spacing: 0.1em; font-size: 12px; fill: var(--tinta-3) !important; }
+.r3-tit-log { letter-spacing: 0.06em; text-transform: none; }
+.r3-nome { font-size: 15.5px; font-weight: 600; fill: var(--tinta-2) !important; }
+.r3-nome-st { fill: var(--indigo-palido) !important; }
+.r3-sub { font-size: 12.5px; font-weight: 450; fill: var(--tinta-3) !important; }
+.r3-tempo { font-family: var(--mono) !important; font-size: 18px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.r3-tempo-st { fill: var(--indigo-claro) !important; }
+.r3-kbs { font-family: var(--mono) !important; font-size: 12.5px; fill: var(--tinta-3) !important; }
+.r3-marca { font-family: var(--mono) !important; font-size: 12px; fill: var(--tinta-3) !important; }
+.r3-linha { cursor: default; }
+
+.r3-chip rect { transition: fill 0.3s, stroke 0.3s; }
+.r3-chip.on rect { fill: rgba(var(--indigo-rgb), 0.22); stroke: rgba(var(--claro-rgb), 0.8); stroke-width: 1; }
+.r3-chip.off rect { fill: transparent; stroke: rgba(166, 170, 198, 0.4); stroke-width: 1; stroke-dasharray: 3 3; }
+.r3-chip-t { font-family: var(--mono) !important; font-size: 11px; transition: fill 0.3s; }
+.r3-chip.on .r3-chip-t { fill: var(--indigo-palido) !important; }
+.r3-chip.off .r3-chip-t { fill: var(--tinta-3) !important; text-decoration: line-through; }
+
+.r3-span-t { font-size: 14px; font-weight: 700; fill: var(--indigo-palido) !important; font-variant-numeric: tabular-nums; }
+
+.cc-b-estreito .r3-tit { font-size: 14px; }
+.cc-b-estreito .r3-nome { font-size: 18px; }
+.cc-b-estreito .r3-sub { font-size: 14px; }
+.cc-b-estreito .r3-tempo { font-size: 19px; }
+.cc-b-estreito .r3-kbs { font-size: 15px; }
+.cc-b-estreito .r3-marca { font-size: 14px; }
+.cc-b-estreito .r3-chip-t { font-size: 13px; }
+.cc-b-estreito .r3-span-t { font-size: 16.5px; }
